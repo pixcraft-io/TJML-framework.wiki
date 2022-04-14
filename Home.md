@@ -596,3 +596,4 @@ The tag is required and contains only an m-body. Forms the framework interface
 | Name | Type | Description |
 | --- | --- | --- |
 | [pixel-perfect] | <code>string</code> | The URL to the email mockup image for testing in the Pixel Perfect mode. |
+| [theme] | <code>string</code> | Dark or light theme of UI. System theme used by default. |
