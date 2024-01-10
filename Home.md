@@ -1,4 +1,4 @@
-## Components
+## Modules
 
 <dl>
 <dt><a href="#module_m-accordion">m-accordion</a></dt>
@@ -25,20 +25,23 @@
  <p>Use data-amp-attributes for apply amp-bind states, E.g.: <pre>data-amp-hidden="mystate == 1"</pre></p></p>
 </dd>
 <dt><a href="#module_m-form-error">m-form-error</a></dt>
-<dd><p>Allows you to display a validation error message when a form is submitted.</p>
-<p>Can only be nested within an m-form </p>
-<p>Supports output patterns with double square brackets </p></dd>
+<dd><p>Allows you to display a validation error message when a form is submitted.
+Can only be nested within an m-form
+Supports output patterns with double square brackets</p>
+</dd>
 <dt><a href="#module_m-form-success">m-form-success</a></dt>
-<dd><p>Displays a form success message.</p>
-<p>Can only be nested within an m-form</p>
-<p>Supports output patterns with double square brackets</p></dd>
+<dd><p>Displays a form success message.
+Can only be nested within an m-form
+Supports output patterns with double square brackets</p>
+</dd>
 <dt><a href="#module_m-list">m-list</a></dt>
 <dd><p>AMP list. The amp-list component fetches dynamic content from a CORS JSON endpoint. The response from the endpoint contains data, which is rendered in the specified template.</p>
 </dd>
 <dt><a href="#module_m-template">m-template</a></dt>
-<dd><p>Tag for using amp-mustache</p>
-<p>The amp-mustache component alone cannot be used in TJML. For it to work correctly, pick the m-template where necessary.</p>
-<p>To insert dynamic elements, use double square brackets <pre> [[]] </pre> instead of curly brackets <pre> {{}} </pre></p></dd>
+<dd><p>Tag for using amp-mustache
+The amp-mustache component alone cannot be used in TJML. For it to work correctly, pick the m-template where necessary.
+To insert dynamic elements, use double square brackets <pre> [[]] </pre> instead of curly brackets <pre> {{}} </pre></p>
+</dd>
 <dt><a href="#module_m-body">m-body</a></dt>
 <dd><p>The overall wrapping of the entire email. The tag is required and can be used in the email only once.</p>
 </dd>
@@ -54,6 +57,9 @@
 <dt><a href="#module_m-column">m-column</a></dt>
 <dd><p>Non-stacking block. (similar to a table cell). Can only be used inside an m-row element</p>
 </dd>
+<dt><a href="#module_m-head">m-head</a></dt>
+<dd><p>Specifies the preheader parameters. Can contain a style tag with the description of styles.</p>
+</dd>
 <dt><a href="#module_m-img">m-img</a></dt>
 <dd><p>Adds an image.</p>
 </dd>
@@ -66,17 +72,14 @@
 <dt><a href="#module_m-separator">m-separator</a></dt>
 <dd><p>Separator (a horizontal line)</p>
 </dd>
+<dt><a href="#module_m-style">m-style</a></dt>
+<dd><p>Hosts your own styles, similar to the style tag</p>
+</dd>
 <dt><a href="#module_m-text">m-text</a></dt>
 <dd><p>Adds text or link. Can contain regular html tags, e.g., &lt;a&gt;, &lt;b&gt;, etc.</p>
 </dd>
 <dt><a href="#module_m-wrap">m-wrap</a></dt>
 <dd><p>Wraps any element. Allows you to limit the width, set the background color or background image</p>
-</dd>
-<dt><a href="#module_m-head">m-head</a></dt>
-<dd><p>Specifies the preheader parameters. Can contain a style tag with the description of styles.</p>
-</dd>
-<dt><a href="#module_m-style">m-style</a></dt>
-<dd><p>Hosts your own styles, similar to the style tag. Must be nested within an m-head.</p>
 </dd>
 <dt><a href="#module_tj-ui">tj-ui</a></dt>
 <dd><p>The tag is required and contains only an m-body. Forms the framework interface</p>
@@ -95,7 +98,7 @@ AMP Accordion. Allows you to create "accordions" in emails
 | [animate] | <code>Boolean</code> | Animated folding and unfolding of sections |
 | [expand-single-section] | <code>Number</code> | Expands a single section |
 
-**Example**
+**Example**  
 ```js
 <m-accordion animate expand-single-section>
 	<m-accordion-section expanded>
@@ -123,7 +126,7 @@ AMP Accordion. Allows you to create "accordions" in emails
 ## m-accordion-body
 AMP Body of an Accordion Section. Allows you to create the body of a section in an "accordion."
 
-**Example**
+**Example**  
 ```js
 <m-accordion>
 	<m-accordion-section>
@@ -143,9 +146,9 @@ AMP Section of an Accordion. Allows you to create a section in an "accordion."
 
 | Name | Type | Description |
 | --- | --- | --- |
-| [expanded] | <code>Boolean</code> | отображать раскрытым по-умолчанию (работает только в amp-версии письма) |
+| [expanded] | <code>Boolean</code> | display opened by default (works only in the amp version of the letter) |
 
-**Example**
+**Example**  
 ```js
 <m-accordion>
 	<m-accordion-section expanded>
@@ -161,7 +164,7 @@ AMP Section of an Accordion. Allows you to create a section in an "accordion."
 ## m-accordion-title
 AMP Title of an Accordion Section. Allows you to create a clickable section heading in the "accordion" that expands or collapses the content of the section
 
-**Example**
+**Example**  
 ```js
 <m-accordion>
 	<m-accordion-section>
@@ -184,12 +187,12 @@ AMP Carousel. Allows you to create carousels of images and content inside the em
 | [width] | <code>Number</code> | <code>600</code> | Carousel width. Must be set in pixels |
 | [height] | <code>Number</code> | <code>300</code> | Carousel height. Must be set in pixels |
 | [layout] | <code>String</code> | <code>responsive</code> | The layout of the carousel. Allowed values:  fill, fixed, fixed-height, flex-item, intrinsic, nodisplay, responsive |
-| [type] | <code>String</code> | <code>slides</code> | Carousel type |
+| [type] | <code>String</code> | <code>slides</code> | Carousel type (slides|carousel) |
 | [loop] | <code>Boolean</code> |  | Carousel loop |
 | [autoplay] | <code>Boolean</code> |  | Carousel autoplay: the slides advance without user interaction |
 | [delay] | <code>Number</code> | <code>5000</code> | Autoplay time |
 
-**Example**
+**Example**  
 ```js
 <m-carousel width="600" height="350">
    <m-img src="img/img1.png" width="100%" height="350" alt=""></m-img>
@@ -201,7 +204,7 @@ AMP Carousel. Allows you to create carousels of images and content inside the em
 
 ## m-form
 AMP form. Allows you to create forms in an email
-When saving an email in Ampier, the action attribute will be generated and substituted automatically
+ When saving an email in Ampier, the action attribute will be generated and substituted automatically
  <p>When using various fields (input, select, textarea), you can assign special attributes to them. These will help while saving the code in Ampier</p>
  <p>- The data-title attribute allows you to set the Title of the field (used when displaying data)  </p>
  <p>- Setting the value of the data-required attribute to ‘1’ will allow you to specify that the field is required.  </p>
@@ -216,7 +219,7 @@ When saving an email in Ampier, the action attribute will be generated and subst
 | [on] | <code>string</code> | <code>&quot;submit-success: AMP.setState({formId: true})&quot;</code> | AMP event handler. If set or generated automatically, the ID of the m-form element will be substituted for formId |
 | [data-title] | <code>string</code> |  | Used to name a form component when saved in Ampier |
 
-**Example**
+**Example**  
 ```js
 <m-form action="https://ampier.io/amp/post/123?key=mykey&format=json">
    ...
@@ -226,16 +229,16 @@ When saving an email in Ampier, the action attribute will be generated and subst
 
 ## m-form-error
 Allows you to display a validation error message when a form is submitted.
-<p>Can only be nested within an m-form </p>
-<p>Supports output patterns with double square brackets </p>
+Can only be nested within an m-form
+Supports output patterns with double square brackets
 
-**Example**
+**Example**  
 ```js
 <m-form>
  <m-form-error>[[#error]]incorrect <b>[[title]]</b><br />[[/error]]</m-form-error>
 </m-form>
 ```
-**Example**
+**Example**  
 ```js
 <m-form>
  <m-form-error></m-form-error>
@@ -245,16 +248,16 @@ Allows you to display a validation error message when a form is submitted.
 
 ## m-form-success
 Displays a form success message.
-<p>Can only be nested within an m-form</p>
-<p>Supports output patterns with double square brackets</p>
+Can only be nested within an m-form
+Supports output patterns with double square brackets
 
-**Example**
+**Example**  
 ```js
 <m-form>
  <m-form-success>Thanks you for submit<br /> [[success]]</m-form-success>
 </m-form>
 ```
-**Example**
+**Example**  
 ```js
 <m-form>
  <m-form-success></m-form-success>
@@ -267,13 +270,16 @@ AMP list. The amp-list component fetches dynamic content from a CORS JSON endpoi
 
 **Properties**
 
-| Name | Type | Description |
-| --- | --- | --- |
-| src | <code>string</code> | URL of list data |
-| [data-title] | <code>string</code> | Used to name a form component when saved in Ampier |
-| [max-items] | <code>number</code> | Maximum of items will be shown |
+| Name | Type | Default | Description |
+| --- | --- | --- | --- |
+| src | <code>string</code> |  | URL of list data |
+| [data-title] | <code>string</code> |  | Used to name a form component when saved in Ampier |
+| [max-items] | <code>number</code> |  | Maximum of items will be shown |
+| [layout] | <code>string</code> | <code>&quot;fill&quot;</code> | Layout type (fill | fixed | fixed-height | flex-item | nodisplay | responsive) |
+| [width] | <code>number</code> |  | width in px |
+| [height] | <code>number</code> |  | height in px |
 
-**Example**
+**Example**  
 ```js
 <m-list src="https://ampier.io/amp/get/123?key=mykey&format=json" max-items="3">
    <div>[[comment]]</div>
@@ -282,11 +288,11 @@ AMP list. The amp-list component fetches dynamic content from a CORS JSON endpoi
 <a name="module_m-template"></a>
 
 ## m-template
-<p>Tag for using amp-mustache</p>
-<p>The amp-mustache component alone cannot be used in TJML. For it to work correctly, pick the m-template where necessary.</p>
-<p>To insert dynamic elements, use double square brackets <pre> [[]] </pre> instead of curly brackets <pre> {{}} </pre></p>
+Tag for using amp-mustache
+The amp-mustache component alone cannot be used in TJML. For it to work correctly, pick the m-template where necessary.
+To insert dynamic elements, use double square brackets <pre> [[]] </pre> instead of curly brackets <pre> {{}} </pre>
 
-**Example**
+**Example**  
 ```js
 <m-template>
   	<div class="comment_item_author">
@@ -312,7 +318,7 @@ The overall wrapping of the entire email. The tag is required and can be used in
 | [font-size] | <code>string</code> | <code>&quot;14px&quot;</code> | Default font size |
 | [line-height] | <code>string</code> | <code>&quot;normal&quot;</code> | Default line height |
 
-**Example**
+**Example**  
 ```js
 <m-body bgcolor="#F2F5F8" font-family="Helvetica, Arial, Tahoma, sans-serif" font-size="17px" line-height="normal">
   some tjml code
@@ -329,9 +335,9 @@ Stacking blocks. Can only be used inside m-boxes
 | --- | --- | --- | --- |
 | [align] | <code>string</code> | <code>&quot;center&quot;</code> | Horizontal alignment. Can be **left / right / center** |
 | [valign] | <code>string</code> | <code>&quot;top&quot;</code> | Vertical alignment. Can be **top / bottom / middle** |
-| [width] | <code>string</code> | <code>300</code> | Block width |
+| [width] | <code>string</code> | <code>300</code> | Block width in px |
 
-**Example**
+**Example**  
 ```js
 <m-boxes align="left" valign="middle">
  <m-box width="435" align="left">...</m-box>
@@ -352,7 +358,7 @@ Wrapping for stacking blocks, can only contain m-box elements
 | [inverted] | <code>boolean</code> |  | Reverses the direction of block stacking. |
 | [direction] | <code>string</code> |  | Deprecated |
 
-**Example**
+**Example**  
 ```js
 <m-boxes align="left" valign="middle">
  <m-box width="435" align="left">...</m-box>
@@ -366,24 +372,25 @@ Button
 
 **Properties**
 
-| Name            | Type                 | Default                                                        | Description                           |
-|-----------------|----------------------|----------------------------------------------------------------|---------------------------------------|
-| [bold]          | <code>Boolean</code> |                                                                | Bold typeface                         |
-| [color]         | <code>string</code>  | <code>&quot;#ffffff&quot;</code>                               | Text color                            |
-| [bgcolor]       | <code>string</code>  |                                                                | Button color                          |
-| [background]    | <code>string</code>  |                                                                | Background image                      |
-| [border-radius] | <code>string</code>  |                                                                | Button rounding radius                |
-| [border-color]  | <code>string</code>  |                                                                | Border color                          |
-| [border-width]  | <code>string</code>  |                                                                | Border width                          |
-| [border-style]  | <code>string</code>  | solid                                                          | Border style (solid\dashed\dotted)    |
-| [border]  | <code>string</code>  |                                                         | Border short form (1px solid #ff00ff) |
-| [href]          | <code>string</code>  | <code>&quot;#&quot;</code>                                     | URL                                   |
-| [height]        | <code>string</code>  | <code>&quot;58px&quot;</code>                                  | Button height                         |
-| [width]         | <code>string</code>  | <code>&quot;100%&quot;</code>                                  | Button width                          |
-| [font-family]   | <code>string</code>  | <code>&quot;Verdana, Arial, Helvetica, sans-serif&quot;</code> | Font family                           |
-| [font-size]     | <code>string</code>  | <code>&quot;14px&quot;</code>                                  | Font size                             |
+| Name | Type | Default | Description |
+| --- | --- | --- | --- |
+| [bold] | <code>Boolean</code> |  | Bold typeface |
+| [color] | <code>string</code> | <code>&quot;#ffffff&quot;</code> | Text color |
+| [bgcolor] | <code>string</code> |  | Button color |
+| [background] | <code>string</code> |  | Background image |
+| [border-radius] | <code>string</code> |  | Button rounding radius |
+| [border-color] | <code>string</code> |  | Border color |
+| [border-width] | <code>string</code> |  | Border width |
+| [border-style] | <code>string</code> |  | Border style (solid|dashed|dotted) |
+| [border] | <code>string</code> |  | Border width, style and color 1px solid #000000 |
+| [href] | <code>string</code> | <code>&quot;#&quot;</code> | URL |
+| [height] | <code>string</code> | <code>58</code> | Button height in px |
+| [width] | <code>string</code> | <code>&quot;100%&quot;</code> | Button width in px or percents |
+| [font-family] | <code>string</code> | <code>&quot;Verdana, Arial, Helvetica, sans-serif&quot;</code> | Font family |
+| [font-size] | <code>string</code> | <code>&quot;14px&quot;</code> | Font size in px or pt |
+| [on] | <code>string</code> |  | AMP event handler |
 
-**Example**
+**Example**  
 ```js
 <m-button href="https://ampier.io" height="40" width="250" bgcolor="#7C1BB7">Button</m-button>
 ```
@@ -399,8 +406,8 @@ Non-stacking block. (similar to a table cell). Can only be used inside an m-row 
 | [align] | <code>string</code> | <code>&quot;center&quot;</code> | Horizontal alignment. Can be left | right | center |
 | [valign] | <code>string</code> | <code>&quot;top&quot;</code> | Vertical alignment. Can be top | bottom | middle |
 | [bgcolor] | <code>string</code> |  | Background color |
-| [width] | <code>string</code> |  | Block width |
-| [height] | <code>string</code> |  | Block height |
+| [width] | <code>string</code> |  | Block width in px or percents |
+| [height] | <code>string</code> |  | Block height in px |
 | [border] | <code>string</code> |  | Border properties, e.g.,  #cccccc 2px solid |
 | [border-top] | <code>string</code> |  | Border top properties, e.g.,#cccccc 2px solid |
 | [border-right] | <code>string</code> |  | Border right properties, e.g.,  #cccccc 2px solid |
@@ -409,12 +416,28 @@ Non-stacking block. (similar to a table cell). Can only be used inside an m-row 
 | [border-radius] | <code>string</code> |  | Rounding radius |
 | [padding] | <code>string</code> |  | Padding. Can be set by 1 to 4 parameters in px, according to the CSS standard |
 
-**Example**
+**Example**  
 ```js
 <m-row>
   <m-column width="60" valign="middle">Col1</m-column>
   <m-column align="right">Col2</m-column>
 </m-row>
+```
+<a name="module_m-head"></a>
+
+## m-head
+Specifies the preheader parameters. Can contain a style tag with the description of styles.
+
+**Properties**
+
+| Name | Type | Default | Description |
+| --- | --- | --- | --- |
+| [preheader] | <code>string</code> |  | Preheader text |
+| [short-preheader] | <code>boolean</code> | <code>false</code> | Use short preheader |
+
+**Example**  
+```js
+<m-head preheader="my preheader" short-preheader></m-head>
 ```
 <a name="module_m-img"></a>
 
@@ -429,6 +452,7 @@ Adds an image.
 | width | <code>string</code> |  | Image width |
 | [height] | <code>string</code> |  | Image height |
 | [alt] | <code>string</code> |  | Alt text — the text that the user will see if the image is not displayed |
+| [title] | <code>string</code> |  | Title text |
 | [href] | <code>string</code> |  | If the attribute is set, the image will turn into a link |
 | [border-radius] | <code>string</code> |  | Rounding radius |
 | [inline] | <code>Boolean</code> |  | Display the image inline |
@@ -436,9 +460,9 @@ Adds an image.
 | [font-size] | <code>string</code> | <code>&quot;14px&quot;</code> | Font size for alt texts |
 | [color] | <code>string</code> | <code>&quot;#000000&quot;</code> | Font color for alt texts |
 
-**Example**
+**Example**  
 ```js
-<m-img src="img/logo.png" width="100" height="60" alt="logo" href="https://ampier.io"></>m-img>
+<m-img src="img/logo.png" href="https://ampier.io" width="100" height="60" alt="logo"></m-img>
 ```
 <a name="module_m-padding"></a>
 
@@ -449,9 +473,9 @@ Creates a vertical indent
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| [size] | <code>Number</code> | <code>10</code> | Vertical indent size |
+| [size] | <code>Number</code> | <code>10</code> | Vertical indent size in px |
 
-**Example**
+**Example**  
 ```js
 <m-padding size="15"></m-padding>
 ```
@@ -466,7 +490,7 @@ Wraps non-stacking blocks (similar to a table row). Can only contain m-column el
 | --- | --- | --- |
 | width | <code>string</code> | The width. Can be specified as pixels or percentages |
 
-**Example**
+**Example**  
 ```js
 <m-row>
   <m-column width="60" valign="middle">Col1</m-column>
@@ -486,9 +510,24 @@ Separator (a horizontal line)
 | [color] | <code>string</code> | <code>&quot;#E2E3ED&quot;</code> | line color |
 | [padding] | <code>Number</code> | <code>10</code> | the indent size before and after the line |
 
-**Example**
+**Example**  
 ```js
 <m-separator size="2" color="#cccccc" padding="15"></m-separator>
+```
+<a name="module_m-style"></a>
+
+## m-style
+Hosts your own styles, similar to the style tag
+
+**Example**  
+```js
+<m-head><m-style>
+.myclass{
+  padding: 10px;
+  width: 100%;
+  background: #cccccc;
+}
+</m-style></m-head>
 ```
 <a name="module_m-text"></a>
 
@@ -504,18 +543,18 @@ Adds text or link. Can contain regular html tags, e.g., &lt;a&gt;, &lt;b&gt;, et
 | [color] | <code>string</code> | <code>&quot;#000000&quot;</code> | Text color |
 | [href] | <code>string</code> |  | A link. If the attribute is specified, the text will be a link |
 | [font-family] | <code>string</code> | <code>&quot;Verdana, Arial, Helvetica, sans-serif&quot;</code> | Font family |
-| [font-size] | <code>string</code> | <code>&quot;14px&quot;</code> | Font size |
-| [line-height] | <code>string</code> | <code>&quot;140%&quot;</code> | Line height |
+| [font-size] | <code>string</code> | <code>&quot;14px&quot;</code> | Font size in px or pt |
+| [line-height] | <code>string</code> | <code>&quot;140%&quot;</code> | Line height in px or percents |
 
-**Example**
+**Example**  
 ```js
 <m-text bold color="#cccccc" font-size="12px">Lorem ipsum sit dolar</m-text>
 ```
-**Example**
+**Example**  
 ```js
 <m-text href="https://ampier.io" color="#0000cc">some link</m-text>
 ```
-**Example**
+**Example**  
 ```js
 <m-text color="#cccccc">text with some <a href="#" style="color:#0000cc">link</a></m-text>
 ```
@@ -528,8 +567,8 @@ Wraps any element. Allows you to limit the width, set the background color or ba
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| [width] | <code>string</code> | <code>&quot;100%&quot;</code> | Block width |
-| [height] | <code>string</code> |  | Block height |
+| [width] | <code>string</code> | <code>&quot;100%&quot;</code> | Block width in px or percents |
+| [height] | <code>string</code> |  | Block height in px |
 | [outlook-width] | <code>string</code> |  | Allows you to set a custom width for Outlook (used for widescreen emails) |
 | [align] | <code>string</code> | <code>&quot;center&quot;</code> | Horizontal alignment. Can be left | right | center |
 | [valign] | <code>string</code> |  | Vertical alignment. Can be top | bottom | middle |
@@ -546,48 +585,17 @@ Wraps any element. Allows you to limit the width, set the background color or ba
 | [outlook-background-image] | <code>string</code> |  | Allows you to set a custom background image for Outlook and Lotus (used for widescreen emails) |
 | [background-position] | <code>string</code> |  | Background image position (Lotus and Outlook will ignore this attribute) |
 
-**Example**
+**Example**  
 ```js
 <m-wrap width="600" bgcolor="#ccffff" align="center">
   ...
 </m-wrap>
 ```
-**Example**
+**Example**  
 ```js
 <m-wrap width="1000" outlook-width="700" background-image="img/bg.png" outlook-background-image="img/bg_out.png">
   ...
 </m-wrap>
-```
-<a name="module_m-head"></a>
-
-## m-head
-Specifies the preheader parameters. Can contain a style tag with the description of styles.
-
-**Properties**
-
-| Name | Type | Default | Description |
-| --- | --- | --- | --- |
-| [preheader] | <code>string</code> |  | Preheader text |
-| [short-preheader] | <code>boolean</code> | <code>false</code> | Use short preheader |
-
-**Example**
-```js
-<m-head preheader="my preheader" short-preheader></m-head>
-```
-<a name="module_m-style"></a>
-
-## m-style
-Hosts your own styles, similar to the style tag. Must be nested within an m-head.
-
-**Example**
-```js
-<m-head><m-style>
-.myclass{
-  padding: 10px;
-  width: 100%;
-  background: #cccccc;
-}
-</m-style></m-head>
 ```
 <a name="module_tj-ui"></a>
 
@@ -599,4 +607,4 @@ The tag is required and contains only an m-body. Forms the framework interface
 | Name | Type | Description |
 | --- | --- | --- |
 | [pixel-perfect] | <code>string</code> | The URL to the email mockup image for testing in the Pixel Perfect mode. |
-| [theme] | <code>string</code> | Dark or light theme of UI. System theme used by default. |
+| [theme] | <code>string</code> | dark or light theme of UI. System theme used by default |
