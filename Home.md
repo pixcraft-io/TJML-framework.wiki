@@ -1,4 +1,4 @@
-## Modules
+## Components
 
 <dl>
 <dt><a href="#module_m-accordion">m-accordion</a></dt>
